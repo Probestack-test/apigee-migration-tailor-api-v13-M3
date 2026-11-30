@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="OAuthV2-GenerateAccessToken" version="SHA-512:1641a1fa311e68eef8d8db94abd9b8a33dd074b71ec987489c535320c85aa643e2b0cdcf6d1c16fac386440951e1e45aba8621c16540f23c5f18c72a24efc2a0"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:671055dc01f81d4f2594a134337a9b3a49215fea2a7bba2d423e169a9b748dba0cd79c882d5d5ce84b0d91cbe4048d73bb8f19be512371161088139ef1148747"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints/>
+</Manifest>
